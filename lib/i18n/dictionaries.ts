@@ -144,9 +144,9 @@ export interface Dictionary {
 
 const en: Dictionary = {
   meta: {
-    title: 'V13 Studio | Software Development & Digital Product Studio',
+    title: 'V13 Studio | Custom Software, Apps and Web Development',
     description:
-      'Independent software studio in Catalonia, Spain. We design and build web apps, mobile apps and backends, from the first idea to production.',
+      'Independent software studio in Tarragona, Spain. Custom mobile apps, websites and backends from the same team that builds and runs its own products.',
     keywords: [
       'software development studio',
       'web development',
@@ -180,77 +180,85 @@ const en: Dictionary = {
     line1: 'BUILD',
     line2: 'BEYOND',
     line3: 'ORDINARY',
-    subtitle: 'Software products designed, built and shipped end to end',
+    subtitle: 'We build your product the way we build our own',
     ctaWork: 'View Work',
     ctaContact: 'Start Project',
     scroll: 'Scroll to Explore',
   },
   services: {
-    metaTitle: 'Software Development Services',
+    metaTitle: 'Services: Apps, Web and Custom Software',
     metaDescription:
-      'Product strategy, UX/UI design, web and mobile development, backend engineering and AI integration. One senior team from first sketch to production.',
+      'Product strategy, UX/UI design, React Native apps, Next.js websites, backend and AI. Fixed price for a fixed scope, and the first call is free.',
     statementHeading: 'What we do.',
     statementBody:
-      'We design and build software end to end: frontend, backend, cloud and DevOps. Solid architecture underneath, careful product work on top.',
+      'Mobile apps, websites and the systems behind them. We design it, build it, ship it and keep it running. And you always talk to the person doing the work, not a salesperson.',
     stack: ['React', 'Node.js', 'Python', 'AWS', 'Azure', 'Docker', 'Kubernetes'],
-    eyebrow: 'Capabilities',
-    headingTop: 'Full-stack',
-    headingAccent: 'capabilities',
+    eyebrow: 'Services',
+    headingTop: 'From idea',
+    headingAccent: 'to production',
     intro:
       'From first sketch to production: strategy, design, web and mobile development, backend and AI. This is what we do every day.',
     items: [
       {
         title: 'Product Strategy',
         description:
-          'We start with questions, not code: who is this for, what should it do first, what can wait. You leave with a roadmap you can actually follow.',
+          'Before any code, we cut: what goes in the first version, what waits and what you can skip. You leave with a fixed scope and a price that stays put.',
       },
       {
         title: 'UX/UI Design',
         description:
-          'Interfaces people understand the first time they open them. We prototype early and test real flows, so what you approve is what ships.',
+          "Screens people get without a manual. You see a clickable prototype before we build anything, so you can change your mind while it's still free.",
       },
       {
-        title: 'Mobile Development',
+        title: 'Mobile Apps',
         description:
-          'iOS and Android apps from one React Native codebase. Faster releases and less maintenance, without giving up the native feel.',
+          'iOS and Android from one React Native codebase. We also handle the parts nobody wants: App Store review, store listings and updates.',
       },
       {
         title: 'Web Development',
         description:
-          'Websites and web apps built with React and Next.js. Quick to load, accessible by default and easy to maintain once we hand over the keys.',
+          'Websites and web apps with React and Next.js: fast, accessible and easy for Google to find. This site and V13 Tools are built this way.',
       },
       {
-        title: 'Backend Engineering',
+        title: 'Backend and Data',
         description:
-          'APIs, data models and infrastructure with Node.js and PostgreSQL. Built to hold up when traffic grows, and instrumented so you know what is going on.',
+          'APIs, databases, payments and real-time features with Node.js and PostgreSQL. Tested, monitored and wired with alerts, so we hear about a bug before your users do.',
       },
       {
         title: 'AI Integration',
         description:
-          'Assistants, search and automation built on Claude and OpenAI models. We pick the reliable option over the demo that breaks on Monday.',
+          'Assistants, search and automation on Claude and OpenAI models, only where they save real work. We pick the reliable option over the demo that breaks on Monday.',
       },
     ],
     howWeWorkHeading: 'How we work',
-    faqHeading: 'Frequently asked questions',
+    faqHeading: 'What people usually ask',
     faq: [
       {
-        q: 'How long does a typical project take?',
-        a: 'It depends on scope, but most products run 8–16 weeks from concept to launch: 1–2 weeks of strategy, 2–4 weeks of design and architecture, then iterative build sprints. We agree a timeline before we start.',
+        q: 'How much does it cost?',
+        a: 'It depends on the scope, so the first thing we do is pin it down with you. For a defined project: a fixed price, in writing, before we start. For a product that will keep growing: a monthly rate. The first call is free, and we follow it up with a written estimate.',
       },
       {
-        q: 'How do you price engagements?',
-        a: 'Fixed scope for well-defined projects, or a monthly rate for ongoing product work. We share an estimate after the first strategy conversation — no surprises later.',
+        q: 'How long does it take?',
+        a: 'A full product usually takes 8 to 16 weeks from the first conversation to launch: 1 or 2 for strategy, 2 to 4 for design and architecture, and the rest in development sprints. We agree on the timeline before starting and you see progress every sprint, not a surprise at the end.',
       },
       {
-        q: 'Can you work with our existing team or codebase?',
-        a: 'Yes. We regularly join in-house teams or pick up existing codebases, review the architecture, and ship alongside your engineers.',
+        q: 'Who will I be talking to?',
+        a: 'The people who design and build your product. There are no salespeople or account managers in between, so what we agree on a call is what gets built.',
+      },
+      {
+        q: "I don't have a technical team. Is that a problem?",
+        a: "Not at all, it's the usual case. We take care of the domain, hosting, app store publishing and maintenance, and explain it without jargon. You make the business decisions and we handle the technical side.",
+      },
+      {
+        q: 'Can you take over a project that has already started?',
+        a: 'Yes. We review the code first and tell you plainly what can be kept and what is worth redoing. Sometimes the answer is "most of it is fine", and that makes it cheaper.',
       },
       {
         q: 'What happens after launch?',
-        a: 'We stay on for monitoring, iteration, and growth work. A launch is a starting point, not a hand-off.',
+        a: "That's when it gets interesting. We watch errors and metrics, fix what comes up and keep improving the product if you want us to. And if you'd rather run it with your own team, we hand it over documented.",
       },
     ],
-    techHeading: 'Technologies we use',
+    techHeading: 'What we build with',
     techGroups: [
       { category: 'Languages', items: ['TypeScript', 'JavaScript', 'HTML', 'CSS'] },
       { category: 'Frontend', items: ['React', 'Angular', 'Next.js', 'Astro', 'Tailwind CSS', 'Material UI', 'react-router-dom', 'TanStack Query', 'Zustand', 'MobX', 'Framer Motion', 'i18next'] },
@@ -272,44 +280,44 @@ const en: Dictionary = {
     durationLabel: 'Duration',
     steps: [
       {
-        title: 'Concept',
-        tagline: 'Blueprint & Strategy',
+        title: 'Understand',
+        tagline: 'What to build, what to skip',
         description:
-          'We map what you want to build and why: users, market, scope. One or two intense weeks that save months later.',
+          'One or two weeks to pin down the problem, who it is for and what fits in the first version. It ends with scope, price and dates in writing.',
         duration: '1-2 weeks',
       },
       {
-        title: 'Architecture',
-        tagline: 'Technical Design',
+        title: 'Design',
+        tagline: 'A prototype before any code',
         description:
-          'We decide how it will work before building it: data model, APIs, screens. Wireframes turn into prototypes, decisions into a build plan.',
+          'Clickable screens and the technical decisions made: data, integrations, app stores. You try it on your phone before a single line of code exists.',
         duration: '2-4 weeks',
       },
       {
-        title: 'Development Sprint',
-        tagline: 'Iterative Building',
+        title: 'Build',
+        tagline: 'Progress you can try',
         description:
-          'We build in short sprints, and every sprint ends with something you can click. Web, mobile and backend move forward together.',
+          'Short sprints, each ending with a version you can open and use. Changes of direction come early, which is when they are cheap.',
         duration: '6-12 weeks',
       },
       {
         title: 'Launch',
-        tagline: 'Deployment & Growth',
+        tagline: 'Ship, then keep improving',
         description:
-          'We ship, watch the numbers and keep iterating. Launch is the start of the conversation, not the end of the project.',
+          'We publish, get through store review and stay to watch errors and metrics. Launch is when the real data starts coming in.',
         duration: 'Ongoing',
       },
     ],
   },
   portfolio: {
-    metaTitle: 'Projects & Selected Work',
+    metaTitle: 'Projects and Our Own Products',
     metaDescription:
-      'Selected software projects by V13 Studio: web platforms, mobile apps and backend systems, with the challenge and the result behind each one.',
-    eyebrow: 'Selected Work',
+      'Cybergarage, V13 Tools, MyYummiBite and WhiteLabelGym: mobile apps, web platforms and backends built at V13 Studio, with the challenge and the result behind each one.',
+    eyebrow: 'Made in-house',
     headingTop: 'Projects',
     headingAccent: 'push boundaries',
-    ctaText: 'Want to see more?',
-    ctaLink: "Let's talk",
+    ctaText: 'Is yours next?',
+    ctaLink: 'Tell us about it',
     viewProject: 'View Project',
     scroll: 'Scroll to Explore',
     all: 'All',
@@ -322,63 +330,63 @@ const en: Dictionary = {
   about: {
     metaTitle: 'About the Studio',
     metaDescription:
-      'V13 Studio is a four-person software studio in Catalonia, Spain. Strategy, design, development and launch, all under one roof.',
+      'Independent software studio based in Roquetes, Tarragona. We build our own products and custom software, and you always talk to the people doing the work.',
     eyebrow: 'About us',
     title: 'About',
-    statement: 'Four people, one studio. We design, build and ship software products end to end.',
+    statement: 'A small studio on purpose. We build custom software, and our own too.',
     intro:
-      'V13 Studio is a four-person software studio in Catalonia, Spain. We take products from idea to production: strategy, design, development and launch, all under one roof.',
+      "V13 Studio is an independent software studio based in Roquetes, in the Terres de l'Ebre region of Catalonia. We design and run four products of our own, so when we talk about timelines, app stores or maintenance, it isn't theory. It's what we do every day.",
     pillars: [
       {
-        title: 'Strategy',
-        description: 'We help you decide what to build and in what order, so the budget goes to the features that matter.',
+        title: 'Product',
+        description: "Four products of our own in the works. What we recommend to you, we've already tried with our own money.",
       },
       {
-        title: 'Design',
-        description: 'Interface and experience design that makes complex things feel simple, on the first use and on the hundredth.',
+        title: 'Direct line',
+        description: 'You talk to the people who design and code. No salespeople in between, so what we agree is what gets built.',
       },
       {
         title: 'Engineering',
-        description: 'Architecture and code meant to last: tested, documented and ready to grow when your product does.',
+        description: 'Tests, security, GDPR and monitoring from day one. Code another team can inherit without crying.',
       },
     ],
-    headingTop: 'Small team.',
-    headingAccent: 'Big impact.',
-    p1: "We're a 4-person studio based in Catalonia, Spain. We build digital products with the precision of an agency and the soul of a startup.",
-    p2: 'No bloated teams. No endless meetings. Just focused execution from people who genuinely care about the outcome.',
-    location: 'CATALONIA, SPAIN',
-    founded: 'Founded',
-    teamHeading: 'The team',
-    valuesHeading: 'What we value',
+    headingTop: 'Small',
+    headingAccent: 'on purpose.',
+    p1: "V13 Studio is an independent software studio based in Roquetes, in the Terres de l'Ebre region of Catalonia. We bring more than 5 years of experience building software, and we apply the same standards to your project as to our own products: Cybergarage, V13 Tools, MyYummiBite and WhiteLabelGym.",
+    p2: "Staying small is a choice. Whoever takes your first call is the one who designs and codes, and when a project needs more hands we bring in people we trust. We work remotely with clients anywhere, and if you're nearby, we meet in person.",
+    location: 'ROQUETES, TARRAGONA',
+    founded: '5+ years of experience',
+    teamHeading: 'All in-house',
+    valuesHeading: "Where we don't compromise",
     values: [
       {
         title: 'Craft',
         description:
-          'The details people feel but rarely name: type that breathes, screens that respond instantly, code that is still readable a year later. That is where we spend the extra hour.',
+          "The details people notice even if they can't name them: a screen that responds instantly, copy that reads clearly the first time, code that is just as readable a year later. That's where the extra hour goes.",
       },
       {
         title: 'Ownership',
         description:
-          'Your product is not a ticket queue to us. We flag risks early, suggest cheaper paths when they exist, and answer for what we ship.',
+          "Your product isn't a ticket in a queue. We flag risks early, suggest the cheaper route when there is one and stand behind what we deliver.",
       },
       {
         title: 'Honesty',
         description:
-          'If something will not work, we say so before it costs you money. Straight answers about scope, deadlines and trade-offs, even when they are not what you hoped to hear.',
+          'If something won\'t work, we tell you before it costs you money. Also when the answer is "you don\'t need to build this".',
       },
     ],
   },
   contact: {
-    eyebrow: 'Contact',
-    headingTop: "Let's build",
-    headingAccent: 'something great',
+    eyebrow: "Let's talk",
+    headingTop: 'Got something',
+    headingAccent: 'in mind?',
     intro:
       'Have a project in mind? Tell us about it. A person, not a bot, reads every message and gets back to you within 24 hours.',
     location: 'Roquetes 43520, Tarragona, Spain',
     nameLabel: 'Name',
     emailLabel: 'Email',
     messageLabel: 'Message',
-    ctaProject: 'Start a Project',
+    ctaProject: 'Book a free first call',
     phoneLabel: 'Tel',
     phoneValue: '+34 650 851 990',
     addressLabel: 'Address',
@@ -387,15 +395,15 @@ const en: Dictionary = {
     errorTitle: 'Something went wrong',
     errorText: 'Your message could not be sent. Please try again, or email us directly at',
     errorMailto: 'v13studio@v13studio.com',
-    successTitle: 'Message sent!',
-    successText: "We'll get back to you within 24 hours.",
+    successTitle: 'Message received',
+    successText: "We'll reply within 24 hours to set up a first call. It's free, with no strings attached.",
     consentText: 'I have read and accept the',
     consentLink: 'Privacy Policy',
   },
   footer: {
     tagline:
-      'Software product studio in Catalonia, Spain. We design, build and ship web, mobile and backend products.',
-    barcelonaTime: 'Barcelona Time',
+      'Independent software studio based in Roquetes, Tarragona. Custom apps, websites and backends, plus products of our own.',
+    barcelonaTime: 'Roquetes time',
     rights: 'V13 Studio. All rights reserved.',
     privacy: 'Privacy',
     terms: 'Terms',
@@ -414,7 +422,7 @@ const en: Dictionary = {
     minRead: 'min read',
     comingSoon: 'New articles coming soon.',
     backToBlog: 'Blog',
-    cta: 'Start a project with V13 Studio',
+    cta: 'Tell us what you want to build',
     sources: 'Sources',
     featured: 'Featured',
     readArticle: 'Read article',
@@ -430,9 +438,9 @@ const en: Dictionary = {
 
 const es: Dictionary = {
   meta: {
-    title: 'V13 Studio | Desarrollo de Software y Producto Digital',
+    title: 'V13 Studio | Desarrollo de apps, webs y software a medida',
     description:
-      'Estudio de software independiente en Cataluña. Diseñamos y desarrollamos aplicaciones web, apps móviles y backends, de la primera idea a producción.',
+      'Estudio de software independiente en Tarragona. Apps móviles, webs y backends a medida, hechos por el mismo equipo que construye sus propios productos.',
     keywords: [
       'desarrollo de software',
       'desarrollo web',
@@ -451,7 +459,7 @@ const es: Dictionary = {
   nav: {
     home: 'Inicio',
     services: 'Servicios',
-    work: 'Trabajo',
+    work: 'Proyectos',
     process: 'Proceso',
     about: 'Nosotros',
     contact: 'Contacto',
@@ -466,77 +474,85 @@ const es: Dictionary = {
     line1: 'CREAMOS',
     line2: 'MÁS ALLÁ',
     line3: 'DE LO COMÚN',
-    subtitle: 'Productos de software diseñados, construidos y lanzados de principio a fin',
+    subtitle: 'Construimos tu producto como construimos los nuestros',
     ctaWork: 'Ver Trabajo',
     ctaContact: 'Iniciar Proyecto',
     scroll: 'Desliza para Explorar',
   },
   services: {
-    metaTitle: 'Servicios de Desarrollo de Software',
+    metaTitle: 'Servicios: apps, webs y software a medida',
     metaDescription:
-      'Estrategia de producto, diseño UX/UI, desarrollo web y móvil, ingeniería backend e integración de IA. Un mismo equipo del primer boceto a producción.',
+      'Estrategia de producto, diseño UX/UI, apps con React Native, webs con Next.js, backend e IA. Precio cerrado por alcance cerrado y primera llamada gratis.',
     statementHeading: 'Qué hacemos.',
     statementBody:
-      'Diseñamos y construimos software de principio a fin: frontend, backend, cloud y DevOps. Arquitectura sólida por debajo, trabajo de producto cuidado por encima.',
+      'Apps móviles, webs y los sistemas que las sostienen. Lo diseñamos, lo programamos, lo publicamos y lo mantenemos en marcha. Y hablas siempre con quien lo está haciendo, no con un comercial.',
     stack: ['React', 'Node.js', 'Python', 'AWS', 'Azure', 'Docker', 'Kubernetes'],
-    eyebrow: 'Capacidades',
-    headingTop: 'Capacidades',
-    headingAccent: 'full-stack',
+    eyebrow: 'Servicios',
+    headingTop: 'De la idea',
+    headingAccent: 'a producción',
     intro:
       'Del primer boceto a producción: estrategia, diseño, desarrollo web y móvil, backend e IA. Esto es lo que hacemos cada día.',
     items: [
       {
-        title: 'Estrategia de Producto',
+        title: 'Estrategia de producto',
         description:
-          'Empezamos con preguntas, no con código: para quién es, qué debe hacer primero, qué puede esperar. Sales con una hoja de ruta que se puede seguir de verdad.',
+          'Antes de escribir código, recortamos: qué entra en la primera versión, qué espera y qué sobra. Sales con un alcance cerrado y un precio que no se mueve.',
       },
       {
         title: 'Diseño UX/UI',
         description:
-          'Interfaces que la gente entiende la primera vez que las abre. Prototipamos pronto y probamos flujos reales, así lo que apruebas es lo que se publica.',
+          'Pantallas que se entienden sin manual. Te enseñamos un prototipo navegable antes de programar, para que cambies de opinión cuando todavía sale gratis.',
       },
       {
-        title: 'Desarrollo Móvil',
+        title: 'Apps móviles',
         description:
-          'Apps para iOS y Android desde un solo código con React Native. Publicaciones más rápidas y menos mantenimiento, sin renunciar a la sensación nativa.',
+          'iOS y Android con un solo código en React Native. También nos ocupamos de lo que nadie quiere hacer: la revisión de Apple, las fichas de tienda y las actualizaciones.',
       },
       {
-        title: 'Desarrollo Web',
+        title: 'Desarrollo web',
         description:
-          'Webs y aplicaciones web con React y Next.js. Cargan rápido, son accesibles por defecto y fáciles de mantener cuando te entregamos las llaves.',
+          'Webs y aplicaciones con React y Next.js: rápidas, accesibles y preparadas para que Google las encuentre. Esta web y V13 Tools están hechas así.',
       },
       {
-        title: 'Ingeniería Backend',
+        title: 'Backend y datos',
         description:
-          'APIs, modelos de datos e infraestructura con Node.js y PostgreSQL. Aguantan cuando crece el tráfico y están instrumentadas para que sepas qué está pasando.',
+          'APIs, bases de datos, pagos y tiempo real con Node.js y PostgreSQL. Con tests, monitorización y alertas, para enterarnos de un fallo antes que tus usuarios.',
       },
       {
         title: 'Integración de IA',
         description:
-          'Asistentes, búsqueda y automatización sobre modelos de Claude y OpenAI. Elegimos la opción fiable antes que la demo que falla el lunes.',
+          'Asistentes, búsqueda y automatización con modelos de Claude y OpenAI, solo donde ahorran trabajo de verdad. Preferimos algo fiable a la demo que falla el lunes.',
       },
     ],
     howWeWorkHeading: 'Cómo trabajamos',
-    faqHeading: 'Preguntas frecuentes',
+    faqHeading: 'Lo que nos suelen preguntar',
     faq: [
       {
-        q: '¿Cuánto dura un proyecto típico?',
-        a: 'Depende del alcance, pero la mayoría de productos van de 8 a 16 semanas del concepto al lanzamiento: 1–2 semanas de estrategia, 2–4 de diseño y arquitectura, y luego sprints iterativos de desarrollo. Acordamos un calendario antes de empezar.',
+        q: '¿Cuánto cuesta?',
+        a: 'Depende del alcance, así que lo primero es cerrarlo contigo. Si el proyecto está definido, precio cerrado y por escrito antes de empezar. Si es un producto que va a seguir creciendo, una tarifa mensual. La primera llamada es gratis y después te mandamos una estimación por escrito.',
       },
       {
-        q: '¿Cómo calculáis el precio?',
-        a: 'Alcance cerrado para proyectos bien definidos, o una tarifa mensual para trabajo de producto continuo. Compartimos una estimación tras la primera conversación de estrategia, sin sorpresas después.',
+        q: '¿Cuánto se tarda?',
+        a: 'Un producto completo suele ir de 8 a 16 semanas entre la primera conversación y el lanzamiento: 1 o 2 de estrategia, de 2 a 4 de diseño y arquitectura, y el resto de desarrollo en sprints. Acordamos el calendario antes de empezar y ves avances en cada sprint, no una sorpresa al final.',
       },
       {
-        q: '¿Podéis trabajar con nuestro equipo o código existente?',
-        a: 'Sí. Nos integramos con equipos internos o retomamos bases de código existentes, revisamos la arquitectura y entregamos junto a vuestros ingenieros.',
+        q: '¿Con quién voy a hablar?',
+        a: 'Con quien diseña y programa tu producto. No hay comerciales ni gestores de cuenta en medio, así que lo que acordamos en una llamada es lo que se construye.',
       },
       {
-        q: '¿Qué pasa tras el lanzamiento?',
-        a: 'Seguimos con monitorización, iteración y crecimiento. Un lanzamiento es un punto de partida, no una despedida.',
+        q: 'No tengo equipo técnico. ¿Es un problema?',
+        a: 'Al contrario, es lo habitual. Nos ocupamos del dominio, el alojamiento, la publicación en las tiendas y el mantenimiento, y te lo explicamos sin jerga. Tú decides sobre tu negocio y de lo técnico nos encargamos nosotros.',
+      },
+      {
+        q: '¿Podéis seguir un proyecto que ya está empezado?',
+        a: 'Sí. Primero revisamos el código y te decimos con franqueza qué se aprovecha y qué conviene rehacer. A veces la respuesta es «casi todo sirve», y entonces sale más barato.',
+      },
+      {
+        q: '¿Qué pasa después del lanzamiento?',
+        a: 'Que empieza lo interesante. Vigilamos errores y métricas, corregimos lo que salga y seguimos mejorando el producto si quieres. Y si prefieres llevarlo con tu propio equipo, te lo entregamos documentado.',
       },
     ],
-    techHeading: 'Tecnologías que usamos',
+    techHeading: 'Con qué lo construimos',
     techGroups: [
       { category: 'Lenguajes', items: ['TypeScript', 'JavaScript', 'HTML', 'CSS'] },
       { category: 'Frontend', items: ['React', 'Angular', 'Next.js', 'Astro', 'Tailwind CSS', 'Material UI', 'react-router-dom', 'TanStack Query', 'Zustand', 'MobX', 'Framer Motion', 'i18next'] },
@@ -558,45 +574,45 @@ const es: Dictionary = {
     durationLabel: 'Duración',
     steps: [
       {
-        title: 'Concepto',
-        tagline: 'Blueprint y Estrategia',
+        title: 'Entender',
+        tagline: 'Qué construir y qué no',
         description:
-          'Aclaramos qué quieres construir y por qué: usuarios, mercado, alcance. Una o dos semanas intensas que ahorran meses después.',
+          'Una o dos semanas para aclarar qué problema resolvemos, para quién y qué cabe en la primera versión. Termina con alcance, precio y fechas por escrito.',
         duration: '1-2 semanas',
       },
       {
-        title: 'Arquitectura',
-        tagline: 'Diseño Técnico',
+        title: 'Diseñar',
+        tagline: 'Prototipo antes que código',
         description:
-          'Decidimos cómo funcionará antes de construirlo: modelo de datos, APIs, pantallas. Los wireframes se vuelven prototipos y las decisiones, un plan de construcción.',
+          'Pantallas navegables y decisiones técnicas tomadas: datos, integraciones, tiendas. Lo pruebas en tu móvil antes de que exista una línea de código.',
         duration: '2-4 semanas',
       },
       {
-        title: 'Desarrollo Sprint',
-        tagline: 'Construcción Iterativa',
+        title: 'Construir',
+        tagline: 'Avances que puedes tocar',
         description:
-          'Construimos en sprints cortos, y cada sprint termina con algo que puedes probar. Web, móvil y backend avanzan a la vez.',
+          'Sprints cortos, y cada uno termina con una versión que puedes abrir y usar. Los cambios de rumbo llegan pronto, que es cuando cuestan poco.',
         duration: '6-12 semanas',
       },
       {
-        title: 'Lanzamiento',
-        tagline: 'Despliegue y Crecimiento',
+        title: 'Lanzar',
+        tagline: 'Publicar y seguir mejorando',
         description:
-          'Publicamos, miramos los números y seguimos iterando. El lanzamiento es el principio de la conversación, no el final del proyecto.',
+          'Publicamos, pasamos la revisión de las tiendas y nos quedamos vigilando errores y métricas. El lanzamiento es cuando empiezan a llegar los datos de verdad.',
         duration: 'Continuo',
       },
     ],
   },
   portfolio: {
-    metaTitle: 'Proyectos y Trabajo Seleccionado',
+    metaTitle: 'Proyectos y productos propios',
     metaDescription:
-      'Proyectos de software de V13 Studio: plataformas web, apps móviles y sistemas backend, con el reto y el resultado detrás de cada uno.',
-    eyebrow: 'Trabajo Seleccionado',
+      'Cybergarage, V13 Tools, MyYummiBite y WhiteLabelGym: apps móviles, plataformas web y backends hechos en V13 Studio, con el reto y el resultado de cada uno.',
+    eyebrow: 'Hecho en casa',
     headingTop: 'Proyectos',
     headingAccent: 'rompen límites',
-    ctaText: '¿Quieres ver más?',
-    ctaLink: 'Hablemos',
-    viewProject: 'Ver Proyecto',
+    ctaText: '¿El siguiente es el tuyo?',
+    ctaLink: 'Cuéntanoslo',
+    viewProject: 'Ver proyecto',
     scroll: 'Desliza para Explorar',
     all: 'Todo',
     detailHeading: 'Detalle de proyectos',
@@ -608,63 +624,63 @@ const es: Dictionary = {
   about: {
     metaTitle: 'Sobre el Estudio',
     metaDescription:
-      'V13 Studio es un estudio de software de cuatro personas en Cataluña. Estrategia, diseño, desarrollo y lanzamiento, todo bajo el mismo techo.',
+      'Estudio de software independiente con base en Roquetes, Tarragona. Construimos productos propios y a medida, y hablas siempre con quien hace el trabajo.',
     eyebrow: 'Sobre nosotros',
     title: 'Nosotros',
-    statement: 'Cuatro personas, un estudio. Diseñamos, construimos y lanzamos productos de software de principio a fin.',
+    statement: 'Un estudio pequeño a propósito. Construimos software a medida y también el nuestro.',
     intro:
-      'V13 Studio es un estudio de software de cuatro personas en Cataluña. Llevamos productos de la idea a producción: estrategia, diseño, desarrollo y lanzamiento, todo bajo el mismo techo.',
+      "V13 Studio es un estudio de software independiente con base en Roquetes, en las Terres de l'Ebre. Diseñamos y mantenemos cuatro productos propios, así que cuando hablamos de plazos, tiendas de apps o mantenimiento no es teoría: es lo que hacemos a diario.",
     pillars: [
       {
-        title: 'Estrategia',
-        description: 'Te ayudamos a decidir qué construir y en qué orden, para que el presupuesto vaya a lo que de verdad importa.',
+        title: 'Producto',
+        description: 'Cuatro productos propios en marcha. Lo que te recomendamos ya lo hemos probado antes con nuestro dinero.',
       },
       {
-        title: 'Diseño',
-        description: 'Diseño de interfaz y experiencia que hace simple lo complejo, en el primer uso y en el número cien.',
+        title: 'Trato directo',
+        description: 'Hablas con quien diseña y programa. Sin comerciales en medio, lo acordado es lo que se construye.',
       },
       {
         title: 'Ingeniería',
-        description: 'Arquitectura y código pensados para durar: probados, documentados y listos para crecer cuando tu producto lo haga.',
+        description: 'Tests, seguridad, RGPD y monitorización desde el primer día. Código que otro equipo puede heredar sin llorar.',
       },
     ],
-    headingTop: 'Equipo pequeño.',
-    headingAccent: 'Gran impacto.',
-    p1: 'Somos un estudio de 4 personas con base en Cataluña, España. Construimos productos digitales con la precisión de una agencia y el alma de una startup.',
-    p2: 'Sin equipos inflados. Sin reuniones interminables. Solo ejecución enfocada de gente que se preocupa de verdad por el resultado.',
-    location: 'CATALUÑA, ESPAÑA',
-    founded: 'Fundado',
-    teamHeading: 'El equipo',
-    valuesHeading: 'Lo que valoramos',
+    headingTop: 'Pequeños',
+    headingAccent: 'a propósito.',
+    p1: "V13 Studio es un estudio de software independiente con base en Roquetes, en las Terres de l'Ebre. Sumamos más de 5 años de experiencia construyendo software, y aplicamos el mismo criterio a tu proyecto que a nuestros propios productos: Cybergarage, V13 Tools, MyYummiBite y WhiteLabelGym.",
+    p2: 'Ser pequeños es una decisión. Quien te atiende en la primera llamada es quien diseña y programa, y cuando un proyecto pide más manos ampliamos el equipo con gente de confianza. Trabajamos en remoto con clientes de cualquier sitio y, si estás cerca, quedamos en persona.',
+    location: 'ROQUETES, TARRAGONA',
+    founded: 'Más de 5 años de experiencia',
+    teamHeading: 'Todo en casa',
+    valuesHeading: 'En qué no cedemos',
     values: [
       {
         title: 'Oficio',
         description:
-          'Los detalles que la gente nota aunque no sepa nombrarlos: tipografía que respira, pantallas que responden al instante, código legible un año después. Ahí es donde invertimos la hora extra.',
+          'Los detalles que se notan aunque nadie sepa nombrarlos: una pantalla que responde al instante, un texto que se entiende a la primera, un código que se lee igual de bien un año después. Ahí es donde gastamos la hora extra.',
       },
       {
-        title: 'Compromiso',
+        title: 'Responsabilidad',
         description:
-          'Tu producto no es una cola de tickets para nosotros. Avisamos de los riesgos pronto, proponemos caminos más baratos cuando existen y respondemos por lo que entregamos.',
+          'Tu producto no es un ticket en una cola. Avisamos de los riesgos pronto, proponemos el camino barato cuando existe y damos la cara por lo que entregamos.',
       },
       {
         title: 'Honestidad',
         description:
-          'Si algo no va a funcionar, lo decimos antes de que te cueste dinero. Respuestas claras sobre alcance, plazos y renuncias, aunque no sean lo que esperabas oír.',
+          'Si algo no va a funcionar, te lo decimos antes de que te cueste dinero. También cuando la respuesta es «esto no hace falta construirlo».',
       },
     ],
   },
   contact: {
-    eyebrow: 'Contacto',
-    headingTop: 'Construyamos',
-    headingAccent: 'algo grande',
+    eyebrow: 'Hablemos',
+    headingTop: '¿Tienes algo',
+    headingAccent: 'en mente?',
     intro:
       '¿Tienes un proyecto en mente? Cuéntanoslo. Lo lee una persona, no un bot, y te responde en menos de 24 horas.',
     location: 'Roquetes 43520, Tarragona, España',
     nameLabel: 'Nombre',
     emailLabel: 'Email',
     messageLabel: 'Mensaje',
-    ctaProject: 'Iniciar Proyecto',
+    ctaProject: 'Pide tu primera llamada gratis',
     phoneLabel: 'Tel',
     phoneValue: '+34 650 851 990',
     addressLabel: 'Dirección',
@@ -673,15 +689,15 @@ const es: Dictionary = {
     errorTitle: 'Algo ha fallado',
     errorText: 'No se ha podido enviar el mensaje. Inténtalo de nuevo o escríbenos directamente a',
     errorMailto: 'v13studio@v13studio.com',
-    successTitle: '¡Mensaje enviado!',
-    successText: 'Te responderemos en 24 horas.',
+    successTitle: 'Mensaje recibido',
+    successText: 'Te respondemos en menos de 24 horas para agendar la primera llamada. Es gratis y sin compromiso.',
     consentText: 'He leído y acepto la',
     consentLink: 'Política de Privacidad',
   },
   footer: {
     tagline:
-      'Estudio de producto de software en Cataluña. Diseñamos, construimos y lanzamos productos web, móviles y backend.',
-    barcelonaTime: 'Hora de Barcelona',
+      'Estudio de software independiente con base en Roquetes, Tarragona. Apps, webs y backends a medida, y también nuestros propios productos.',
+    barcelonaTime: 'Hora de Roquetes',
     rights: 'V13 Studio. Todos los derechos reservados.',
     privacy: 'Privacidad',
     terms: 'Términos',
@@ -700,7 +716,7 @@ const es: Dictionary = {
     minRead: 'min de lectura',
     comingSoon: 'Próximamente nuevos artículos.',
     backToBlog: 'Blog',
-    cta: 'Inicia un proyecto con V13 Studio',
+    cta: 'Cuéntanos qué quieres construir',
     sources: 'Fuentes',
     featured: 'Destacado',
     readArticle: 'Leer artículo',
@@ -716,9 +732,9 @@ const es: Dictionary = {
 
 const ca: Dictionary = {
   meta: {
-    title: 'V13 Studio | Desenvolupament de Programari i Producte Digital',
+    title: "V13 Studio | Desenvolupament d'apps, webs i programari a mida",
     description:
-      'Estudi de programari independent a Catalunya. Dissenyem i desenvolupem aplicacions web, apps mòbils i backends, de la primera idea a producció.',
+      'Estudi de programari independent a Tarragona. Apps mòbils, webs i backends a mida, fets pel mateix equip que construeix els seus propis productes.',
     keywords: [
       'desenvolupament de programari',
       'desenvolupament web',
@@ -737,7 +753,7 @@ const ca: Dictionary = {
   nav: {
     home: 'Inici',
     services: 'Serveis',
-    work: 'Treball',
+    work: 'Projectes',
     process: 'Procés',
     about: 'Nosaltres',
     contact: 'Contacte',
@@ -752,77 +768,85 @@ const ca: Dictionary = {
     line1: 'CREEM',
     line2: 'MÉS ENLLÀ',
     line3: 'DEL COMÚ',
-    subtitle: 'Productes de programari dissenyats, construïts i llançats de principi a fi',
+    subtitle: 'Construïm el teu producte com construïm els nostres',
     ctaWork: 'Veure Treball',
     ctaContact: 'Iniciar Projecte',
     scroll: 'Desplaça per Explorar',
   },
   services: {
-    metaTitle: 'Serveis de Desenvolupament de Programari',
+    metaTitle: 'Serveis: apps, webs i programari a mida',
     metaDescription:
-      "Estratègia de producte, disseny UX/UI, desenvolupament web i mòbil, enginyeria backend i integració d'IA. Un mateix equip del primer esbós a producció.",
+      'Estratègia de producte, disseny UX/UI, apps amb React Native, webs amb Next.js, backend i IA. Preu tancat per abast tancat i primera trucada gratis.',
     statementHeading: 'Què fem.',
     statementBody:
-      'Dissenyem i construïm programari de principi a fi: frontend, backend, cloud i DevOps. Arquitectura sòlida per sota, treball de producte acurat per sobre.',
+      'Apps mòbils, webs i els sistemes que les sostenen. Ho dissenyem, ho programem, ho publiquem i ho mantenim en marxa. I parles sempre amb qui ho està fent, no amb un comercial.',
     stack: ['React', 'Node.js', 'Python', 'AWS', 'Azure', 'Docker', 'Kubernetes'],
-    eyebrow: 'Capacitats',
-    headingTop: 'Capacitats',
-    headingAccent: 'full-stack',
+    eyebrow: 'Serveis',
+    headingTop: 'De la idea',
+    headingAccent: 'a producció',
     intro:
       "Del primer esbós a producció: estratègia, disseny, desenvolupament web i mòbil, backend i IA. Això és el que fem cada dia.",
     items: [
       {
-        title: 'Estratègia de Producte',
+        title: 'Estratègia de producte',
         description:
-          'Comencem amb preguntes, no amb codi: per a qui és, què ha de fer primer, què pot esperar. En surts amb un full de ruta que es pot seguir de debò.',
+          "Abans d'escriure codi, retallem: què entra a la primera versió, què espera i què sobra. En surts amb un abast tancat i un preu que no es mou.",
       },
       {
         title: 'Disseny UX/UI',
         description:
-          'Interfícies que la gent entén el primer cop que les obre. Prototipem aviat i provem fluxos reals, així el que aproves és el que es publica.',
+          "Pantalles que s'entenen sense manual. T'ensenyem un prototip navegable abans de programar, perquè canviïs d'opinió quan encara surt gratis.",
       },
       {
-        title: 'Desenvolupament Mòbil',
+        title: 'Apps mòbils',
         description:
-          "Apps per a iOS i Android des d'un sol codi amb React Native. Publicacions més ràpides i menys manteniment, sense renunciar a la sensació nativa.",
+          "iOS i Android amb un sol codi en React Native. També ens ocupem del que ningú vol fer: la revisió d'Apple, les fitxes de botiga i les actualitzacions.",
       },
       {
-        title: 'Desenvolupament Web',
+        title: 'Desenvolupament web',
         description:
-          'Webs i aplicacions web amb React i Next.js. Carreguen ràpid, són accessibles per defecte i fàcils de mantenir quan et donem les claus.',
+          'Webs i aplicacions amb React i Next.js: ràpides, accessibles i preparades perquè Google les trobi. Aquesta web i V13 Tools estan fetes així.',
       },
       {
-        title: 'Enginyeria Backend',
+        title: 'Backend i dades',
         description:
-          'APIs, models de dades i infraestructura amb Node.js i PostgreSQL. Aguanten quan creix el trànsit i estan instrumentades perquè sàpigues què està passant.',
+          "APIs, bases de dades, pagaments i temps real amb Node.js i PostgreSQL. Amb tests, monitoratge i alertes, per assabentar-nos d'un error abans que els teus usuaris.",
       },
       {
         title: "Integració d'IA",
         description:
-          "Assistents, cerca i automatització sobre models de Claude i OpenAI. Triem l'opció fiable abans que la demo que falla dilluns.",
+          'Assistents, cerca i automatització amb models de Claude i OpenAI, només on estalvien feina de debò. Preferim una cosa fiable a la demo que falla dilluns.',
       },
     ],
     howWeWorkHeading: 'Com treballem',
-    faqHeading: 'Preguntes freqüents',
+    faqHeading: 'El que ens solen preguntar',
     faq: [
       {
-        q: 'Quant dura un projecte típic?',
-        a: "Depèn de l'abast, però la majoria de productes van de 8 a 16 setmanes del concepte al llançament: 1–2 setmanes d'estratègia, 2–4 de disseny i arquitectura, i després sprints iteratius de desenvolupament. Acordem un calendari abans de començar.",
+        q: 'Quant costa?',
+        a: "Depèn de l'abast, així que el primer és tancar-lo amb tu. Si el projecte està definit, preu tancat i per escrit abans de començar. Si és un producte que continuarà creixent, una tarifa mensual. La primera trucada és gratis i després t'enviem una estimació per escrit.",
       },
       {
-        q: 'Com calculeu el preu?',
-        a: "Abast tancat per a projectes ben definits, o una tarifa mensual per a feina de producte contínua. Compartim una estimació després de la primera conversa d'estratègia, sense sorpreses després.",
+        q: 'Quant es triga?',
+        a: "Un producte complet sol anar de 8 a 16 setmanes entre la primera conversa i el llançament: 1 o 2 d'estratègia, de 2 a 4 de disseny i arquitectura, i la resta de desenvolupament en sprints. Acordem el calendari abans de començar i veus avenços a cada sprint, no una sorpresa al final.",
       },
       {
-        q: 'Podeu treballar amb el nostre equip o codi existent?',
-        a: "Sí. Ens integrem amb equips interns o reprenem bases de codi existents, revisem l'arquitectura i lliurem al costat dels vostres enginyers.",
+        q: 'Amb qui parlaré?',
+        a: 'Amb qui dissenya i programa el teu producte. No hi ha comercials ni gestors de comptes pel mig, així que el que acordem en una trucada és el que es construeix.',
+      },
+      {
+        q: 'No tinc equip tècnic. És un problema?',
+        a: "Al contrari, és el més habitual. Ens ocupem del domini, l'allotjament, la publicació a les botigues i el manteniment, i t'ho expliquem sense argot. Tu decideixes sobre el teu negoci i de la part tècnica ens n'encarreguem nosaltres.",
+      },
+      {
+        q: 'Podeu continuar un projecte que ja està començat?',
+        a: "Sí. Primer revisem el codi i et diem amb franquesa què s'aprofita i què convé refer. De vegades la resposta és «gairebé tot serveix», i llavors surt més barat.",
       },
       {
         q: 'Què passa després del llançament?',
-        a: 'Continuem amb monitoratge, iteració i creixement. Un llançament és un punt de partida, no un comiat.',
+        a: "Que comença la part interessant. Vigilem errors i mètriques, corregim el que surti i continuem millorant el producte si vols. I si prefereixes portar-lo amb el teu propi equip, te l'entreguem documentat.",
       },
     ],
-    techHeading: 'Tecnologies que fem servir',
+    techHeading: 'Amb què ho construïm',
     techGroups: [
       { category: 'Llenguatges', items: ['TypeScript', 'JavaScript', 'HTML', 'CSS'] },
       { category: 'Frontend', items: ['React', 'Angular', 'Next.js', 'Astro', 'Tailwind CSS', 'Material UI', 'react-router-dom', 'TanStack Query', 'Zustand', 'MobX', 'Framer Motion', 'i18next'] },
@@ -844,45 +868,45 @@ const ca: Dictionary = {
     durationLabel: 'Durada',
     steps: [
       {
-        title: 'Concepte',
-        tagline: 'Blueprint i Estratègia',
+        title: 'Entendre',
+        tagline: 'Què construir i què no',
         description:
-          'Aclarim què vols construir i per què: usuaris, mercat, abast. Una o dues setmanes intenses que estalvien mesos després.',
+          'Una o dues setmanes per aclarir quin problema resolem, per a qui i què cap a la primera versió. Acaba amb abast, preu i dates per escrit.',
         duration: '1-2 setmanes',
       },
       {
-        title: 'Arquitectura',
-        tagline: 'Disseny Tècnic',
+        title: 'Dissenyar',
+        tagline: 'Prototip abans que codi',
         description:
-          'Decidim com funcionarà abans de construir-ho: model de dades, APIs, pantalles. Els wireframes es tornen prototips i les decisions, un pla de construcció.',
+          'Pantalles navegables i decisions tècniques preses: dades, integracions, botigues. Ho proves al teu mòbil abans que existeixi una línia de codi.',
         duration: '2-4 setmanes',
       },
       {
-        title: 'Desenvolupament Sprint',
-        tagline: 'Construcció Iterativa',
+        title: 'Construir',
+        tagline: 'Avenços que pots tocar',
         description:
-          'Construïm en sprints curts, i cada sprint acaba amb alguna cosa que pots provar. Web, mòbil i backend avancen alhora.',
+          'Sprints curts, i cadascun acaba amb una versió que pots obrir i fer servir. Els canvis de rumb arriben aviat, que és quan costen poc.',
         duration: '6-12 setmanes',
       },
       {
-        title: 'Llançament',
-        tagline: 'Desplegament i Creixement',
+        title: 'Llançar',
+        tagline: 'Publicar i seguir millorant',
         description:
-          'Publiquem, mirem els números i seguim iterant. El llançament és el principi de la conversa, no el final del projecte.',
+          'Publiquem, passem la revisió de les botigues i ens quedem vigilant errors i mètriques. El llançament és quan comencen a arribar les dades de debò.',
         duration: 'Continu',
       },
     ],
   },
   portfolio: {
-    metaTitle: 'Projectes i Treball Seleccionat',
+    metaTitle: 'Projectes i productes propis',
     metaDescription:
-      'Projectes de programari de V13 Studio: plataformes web, apps mòbils i sistemes backend, amb el repte i el resultat darrere de cadascun.',
-    eyebrow: 'Treball Seleccionat',
+      'Cybergarage, V13 Tools, MyYummiBite i WhiteLabelGym: apps mòbils, plataformes web i backends fets a V13 Studio, amb el repte i el resultat de cadascun.',
+    eyebrow: 'Fet a casa',
     headingTop: 'Projectes',
     headingAccent: 'trenquen límits',
-    ctaText: 'Vols veure’n més?',
-    ctaLink: 'Parlem-ne',
-    viewProject: 'Veure Projecte',
+    ctaText: 'El següent és el teu?',
+    ctaLink: "Explica'ns-ho",
+    viewProject: 'Veure projecte',
     scroll: 'Desplaça per Explorar',
     all: 'Tot',
     detailHeading: 'Detall de projectes',
@@ -894,63 +918,63 @@ const ca: Dictionary = {
   about: {
     metaTitle: "Sobre l'Estudi",
     metaDescription:
-      'V13 Studio és un estudi de programari de quatre persones a Catalunya. Estratègia, disseny, desenvolupament i llançament, tot sota el mateix sostre.',
+      'Estudi de programari independent amb base a Roquetes, Tarragona. Construïm productes propis i a mida, i parles sempre amb qui fa la feina.',
     eyebrow: 'Sobre nosaltres',
     title: 'Nosaltres',
-    statement: 'Quatre persones, un estudi. Dissenyem, construïm i llancem productes de programari de principi a fi.',
+    statement: 'Un estudi petit a propòsit. Construïm programari a mida i també el nostre.',
     intro:
-      'V13 Studio és un estudi de programari de quatre persones a Catalunya. Portem productes de la idea a producció: estratègia, disseny, desenvolupament i llançament, tot sota el mateix sostre.',
+      "V13 Studio és un estudi de programari independent amb base a Roquetes, a les Terres de l'Ebre. Dissenyem i mantenim quatre productes propis, així que quan parlem de terminis, botigues d'apps o manteniment no és teoria: és el que fem cada dia.",
     pillars: [
       {
-        title: 'Estratègia',
-        description: "T'ajudem a decidir què construir i en quin ordre, perquè el pressupost vagi al que de debò importa.",
+        title: 'Producte',
+        description: 'Quatre productes propis en marxa. El que et recomanem ja ho hem provat abans amb els nostres diners.',
       },
       {
-        title: 'Disseny',
-        description: "Disseny d'interfície i experiència que fa simple allò complex, en el primer ús i en el número cent.",
+        title: 'Tracte directe',
+        description: "Parles amb qui dissenya i programa. Sense comercials pel mig, el que s'acorda és el que es construeix.",
       },
       {
         title: 'Enginyeria',
-        description: 'Arquitectura i codi pensats per durar: provats, documentats i a punt per créixer quan el teu producte ho faci.',
+        description: 'Tests, seguretat, RGPD i monitoratge des del primer dia. Codi que un altre equip pot heretar sense plorar.',
       },
     ],
-    headingTop: 'Equip petit.',
-    headingAccent: 'Gran impacte.',
-    p1: "Som un estudi de 4 persones amb base a Catalunya, Espanya. Construïm productes digitals amb la precisió d'una agència i l'ànima d'una startup.",
-    p2: 'Sense equips inflats. Sense reunions interminables. Només execució enfocada de gent que es preocupa de debò pel resultat.',
-    location: 'CATALUNYA, ESPANYA',
-    founded: 'Fundat',
-    teamHeading: "L'equip",
-    valuesHeading: 'El que valorem',
+    headingTop: 'Petits',
+    headingAccent: 'a propòsit.',
+    p1: "V13 Studio és un estudi de programari independent amb base a Roquetes, a les Terres de l'Ebre. Sumem més de 5 anys d'experiència construint programari, i apliquem el mateix criteri al teu projecte que als nostres propis productes: Cybergarage, V13 Tools, MyYummiBite i WhiteLabelGym.",
+    p2: "Ser petits és una decisió. Qui t'atén a la primera trucada és qui dissenya i programa, i quan un projecte demana més mans ampliem l'equip amb gent de confiança. Treballem en remot amb clients d'arreu i, si ets a prop, quedem en persona.",
+    location: 'ROQUETES, TARRAGONA',
+    founded: "Més de 5 anys d'experiència",
+    teamHeading: 'Tot a casa',
+    valuesHeading: 'On no cedim',
     values: [
       {
         title: 'Ofici',
         description:
-          'Els detalls que la gent nota encara que no els sàpiga anomenar: tipografia que respira, pantalles que responen a l’instant, codi llegible un any després. És on invertim l’hora extra.',
+          "Els detalls que es noten encara que ningú sàpiga anomenar-los: una pantalla que respon a l'instant, un text que s'entén a la primera, un codi que es llegeix igual de bé un any després. Aquí és on gastem l'hora extra.",
       },
       {
-        title: 'Compromís',
+        title: 'Responsabilitat',
         description:
-          'El teu producte no és una cua de tiquets per a nosaltres. Avisem dels riscos aviat, proposem camins més barats quan existeixen i responem pel que lliurem.',
+          'El teu producte no és un tiquet en una cua. Avisem dels riscos aviat, proposem el camí barat quan existeix i donem la cara pel que entreguem.',
       },
       {
         title: 'Honestedat',
         description:
-          'Si alguna cosa no funcionarà, ho diem abans que et costi diners. Respostes clares sobre abast, terminis i renúncies, encara que no siguin el que esperaves sentir.',
+          "Si una cosa no funcionarà, t'ho diem abans que et costi diners. També quan la resposta és «això no cal construir-ho».",
       },
     ],
   },
   contact: {
-    eyebrow: 'Contacte',
-    headingTop: 'Construïm',
-    headingAccent: 'alguna cosa gran',
+    eyebrow: 'Parlem',
+    headingTop: 'Tens alguna cosa',
+    headingAccent: 'al cap?',
     intro:
       "Tens un projecte en ment? Explica'ns-el. El llegeix una persona, no un bot, i et respon en menys de 24 hores.",
     location: 'Roquetes 43520, Tarragona, Espanya',
     nameLabel: 'Nom',
     emailLabel: 'Email',
     messageLabel: 'Missatge',
-    ctaProject: 'Iniciar Projecte',
+    ctaProject: 'Demana la primera trucada gratis',
     phoneLabel: 'Tel',
     phoneValue: '+34 650 851 990',
     addressLabel: 'Direcció',
@@ -959,15 +983,15 @@ const ca: Dictionary = {
     errorTitle: 'Alguna cosa ha fallat',
     errorText: "No s'ha pogut enviar el missatge. Torna-ho a provar o escriu-nos directament a",
     errorMailto: 'v13studio@v13studio.com',
-    successTitle: 'Missatge enviat!',
-    successText: 'Et respondrem en 24 hores.',
+    successTitle: 'Missatge rebut',
+    successText: 'Et responem en menys de 24 hores per agendar la primera trucada. És gratis i sense compromís.',
     consentText: 'He llegit i accepto la',
     consentLink: 'Política de Privacitat',
   },
   footer: {
     tagline:
-      'Estudi de producte de programari a Catalunya. Dissenyem, construïm i llancem productes web, mòbils i backend.',
-    barcelonaTime: 'Hora de Barcelona',
+      'Estudi de programari independent amb base a Roquetes, Tarragona. Apps, webs i backends a mida, i també els nostres propis productes.',
+    barcelonaTime: 'Hora de Roquetes',
     rights: 'V13 Studio. Tots els drets reservats.',
     privacy: 'Privacitat',
     terms: 'Termes',
@@ -986,7 +1010,7 @@ const ca: Dictionary = {
     minRead: 'min de lectura',
     comingSoon: 'Nous articles ben aviat.',
     backToBlog: 'Blog',
-    cta: 'Inicia un projecte amb V13 Studio',
+    cta: "Explica'ns què vols construir",
     sources: 'Fonts',
     featured: 'Destacat',
     readArticle: 'Llegir article',

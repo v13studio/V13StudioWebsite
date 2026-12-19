@@ -570,7 +570,7 @@ export function Work({ projects }: { projects: SheetProject[] }) {
       {/* ── PROCESS footer ── */}
       <div ref={footerRef} className="pointer-events-none absolute inset-x-0 bottom-[6vh] z-30 text-center" style={{ opacity: 0 }}>
         <p className="font-mono text-[10px] uppercase tracking-[0.32em] text-white/35 sm:text-[11px]">
-          V13 Studio — Next-Generation Software &amp; Digital Products
+          {t.hero.eyebrow} — {t.hero.subtitle}
         </p>
       </div>
 
@@ -619,7 +619,7 @@ export function Work({ projects }: { projects: SheetProject[] }) {
           </div>
 
           <p className="mt-14 font-mono text-[10px] uppercase tracking-[0.32em] text-white/40 sm:text-[11px]">
-            V13 Studio — Next-Generation Software &amp; Digital Products
+            {t.hero.eyebrow} — {t.hero.subtitle}
           </p>
         </div>
       </div>
