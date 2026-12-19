@@ -1,7 +1,8 @@
 "use client"
 
 import { useMemo, useState, useEffect, useRef, type CSSProperties } from "react"
-import { useT } from "@/components/i18n-provider"
+import Link from "next/link"
+import { useLocale, useT } from "@/components/i18n-provider"
 import type { SheetProject } from "@/lib/content"
 import { WorkMobile } from "./work-mobile"
 import { SectionMoreLink } from "@/components/section-more-link"
@@ -34,6 +35,7 @@ const NODES = [
  */
 export function Work({ projects }: { projects: SheetProject[] }) {
   const t = useT()
+  const locale = useLocale()
   const allLabel = t.portfolio.all
   const steps = t.process.steps.slice(0, 4)
   const pillars = t.about.pillars.slice(0, 3)
@@ -395,6 +397,17 @@ export function Work({ projects }: { projects: SheetProject[] }) {
                   }}
                 >
                   <article className="w-[360px] rounded-[22px] border border-white/20 bg-white/[0.08] p-7 shadow-[0_20px_70px_-20px_rgba(0,0,0,0.8),inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-2xl">
+                    {project.image ? (
+                      // Hidden on short viewports: the taller card would run into the heading and tabs.
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        loading="lazy"
+                        decoding="async"
+                        className="mb-5 aspect-[16/9] w-full rounded-xl border border-white/10 object-cover [@media(max-height:800px)]:hidden"
+                      />
+                    ) : null}
                     <h3 className="text-[26px] leading-tight text-white" style={{ fontFamily: "var(--font-serif)" }}>
                       {project.title}
                     </h3>
@@ -410,9 +423,13 @@ export function Work({ projects }: { projects: SheetProject[] }) {
                         {t.portfolio.viewProject}
                       </a>
                     ) : (
-                      <span className="mt-6 inline-flex rounded-md border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-white/90">
+                      <Link
+                        href={`/${locale}/work`}
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-6 inline-flex rounded-md border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium text-white transition-colors hover:bg-white/20"
+                      >
                         {t.portfolio.viewProject}
-                      </span>
+                      </Link>
                     )}
                   </article>
                 </div>

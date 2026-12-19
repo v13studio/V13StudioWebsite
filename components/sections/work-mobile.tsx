@@ -1,6 +1,7 @@
 "use client"
 
-import { useT } from "@/components/i18n-provider"
+import Link from "next/link"
+import { useLocale, useT } from "@/components/i18n-provider"
 import type { SheetProject } from "@/lib/content"
 import { SectionMoreLink } from "@/components/section-more-link"
 
@@ -12,6 +13,7 @@ import { SectionMoreLink } from "@/components/section-more-link"
  */
 export function WorkMobile({ projects }: { projects: SheetProject[] }) {
   const t = useT()
+  const locale = useLocale()
   const steps = t.process.steps.slice(0, 4)
   const pillars = t.about.pillars.slice(0, 3)
 
@@ -36,6 +38,16 @@ export function WorkMobile({ projects }: { projects: SheetProject[] }) {
                 key={p.id}
                 className="rounded-2xl border border-white/12 bg-white/[0.04] p-5"
               >
+                {p.image ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={p.image}
+                    alt={p.title}
+                    loading="lazy"
+                    decoding="async"
+                    className="mb-4 aspect-[16/9] w-full rounded-xl border border-white/10 object-cover"
+                  />
+                ) : null}
                 <div className="flex items-baseline justify-between gap-3">
                   <h3
                     className="text-xl leading-tight text-white"
@@ -66,7 +78,17 @@ export function WorkMobile({ projects }: { projects: SheetProject[] }) {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                     </svg>
                   </a>
-                ) : null}
+                ) : (
+                  <Link
+                    href={`/${locale}/work`}
+                    className="mt-4 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-[#9268f6] transition-opacity hover:opacity-80"
+                  >
+                    {t.portfolio.viewProject}
+                    <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                  </Link>
+                )}
               </article>
             ))}
           </div>

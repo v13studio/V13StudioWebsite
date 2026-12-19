@@ -107,7 +107,18 @@ export function ProjectsBento({
                 open ? 'mt-0 grid-rows-[0fr] opacity-0' : 'mt-4 flex-1 grid-rows-[1fr] opacity-100',
               )}
             >
-              <div className="overflow-hidden">
+              <div className="flex flex-col overflow-hidden">
+                {p.image ? (
+                  // Grows past 16:9 on the tall featured tile, so covers keep their subject centred.
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={p.image}
+                    alt={p.title}
+                    loading={i < 2 ? 'eager' : 'lazy'}
+                    decoding="async"
+                    className="mb-4 aspect-[16/9] min-h-0 w-full grow rounded-xl border border-white/10 object-cover"
+                  />
+                ) : null}
                 {p.description ? (
                   <p className="line-clamp-3 text-sm leading-relaxed text-white/55">{p.description}</p>
                 ) : null}
@@ -187,6 +198,8 @@ export function ProjectsBento({
                     <img
                       src={p.image}
                       alt={p.title}
+                      loading="lazy"
+                      decoding="async"
                       className="mb-5 aspect-[16/9] w-full rounded-2xl border border-white/10 object-cover"
                     />
                   ) : null}

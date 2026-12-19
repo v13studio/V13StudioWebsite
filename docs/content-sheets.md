@@ -9,12 +9,12 @@ Editas la hoja → la web se actualiza sola en ≤10 minutos. Sin deploys.
 2. Primera fila de cada pestaña = cabeceras EXACTAS (en minúsculas):
 
    **projects**: `id`, `title`, `year`, `color`, `tags`, `url`, `category_en`, `category_es`, `category_ca`, `description_en`, `description_es`, `description_ca`
-   - Opcionales (solo los muestra la ficha desplegada de `/work`): `client`, `image`, `role_en`, `role_es`, `role_ca`, `challenge_en`, `challenge_es`, `challenge_ca`, `result_en`, `result_es`, `result_ca`
+   - Opcionales: `image` (portada de la tarjeta en `/work` y en la home) y, solo en la ficha desplegada de `/work`, `client`, `role_en`, `role_es`, `role_ca`, `challenge_en`, `challenge_es`, `challenge_ca`, `result_en`, `result_es`, `result_ca`
    - Una columna por idioma: `category_en/es/ca` en una sola cabecera no se lee y la celda sale vacía.
    - `tags`: separadas por comas (`React Native, NestJS`)
    - `color`: hex (`#8B5CF6`)
-   - `url`: opcional, enlace al proyecto. Siempre con `https://`: sin él el navegador lo trata como ruta relativa de la web.
-   - `image`: opcional, URL de la imagen o ruta bajo `public/` (`/projects/x.webp`)
+   - `url`: opcional, enlace público al proyecto (web o ficha de tienda). Siempre con `https://`: sin él el navegador lo trata como ruta relativa de la web. Con la celda vacía, «Ver proyecto» en la home lleva a `/work`.
+   - `image`: opcional, URL de la imagen o ruta bajo `public/` (`/projects/<id>.webp`). En 16:9 y con lo importante centrado: la tarjeta grande de `/work` recorta los lados. Si es una ruta de `public/`, el fichero tiene que estar desplegado antes de escribirla en la hoja.
    - `description_*`: cabe en la tarjeta del carrusel de la home hasta unos 170 caracteres.
    - El orden de las filas es el orden en la web; la primera ocupa la tarjeta grande de `/work`.
    - Una fila sin `id` o `title` se ignora.
