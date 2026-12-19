@@ -9,9 +9,14 @@ Editas la hoja → la web se actualiza sola en ≤10 minutos. Sin deploys.
 2. Primera fila de cada pestaña = cabeceras EXACTAS (en minúsculas):
 
    **projects**: `id`, `title`, `year`, `color`, `tags`, `url`, `category_en`, `category_es`, `category_ca`, `description_en`, `description_es`, `description_ca`
+   - Opcionales (solo los muestra la ficha desplegada de `/work`): `client`, `image`, `role_en`, `role_es`, `role_ca`, `challenge_en`, `challenge_es`, `challenge_ca`, `result_en`, `result_es`, `result_ca`
+   - Una columna por idioma: `category_en/es/ca` en una sola cabecera no se lee y la celda sale vacía.
    - `tags`: separadas por comas (`React Native, NestJS`)
    - `color`: hex (`#8B5CF6`)
-   - `url`: opcional, enlace al proyecto
+   - `url`: opcional, enlace al proyecto. Siempre con `https://`: sin él el navegador lo trata como ruta relativa de la web.
+   - `image`: opcional, URL de la imagen o ruta bajo `public/` (`/projects/x.webp`)
+   - `description_*`: cabe en la tarjeta del carrusel de la home hasta unos 170 caracteres.
+   - El orden de las filas es el orden en la web; la primera ocupa la tarjeta grande de `/work`.
    - Una fila sin `id` o `title` se ignora.
 
    **team**: `initials`, `color`, `role_en`, `role_es`, `role_ca`
